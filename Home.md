@@ -1,20 +1,8 @@
-
 # **INTRODUCTION OF RANGOLI BOT**
-In this system we tried to extend a very specific form of art i.e. Rangoli [1] and scale it up to apply on any surface using machine particularly computer.
-Rangoli came into existence from two words Rang which means color and Holi which implies festival of colors. Rangoli is an articulation of the
-imaginative self, regularly saw as a manifestation of representation toward oneself. Rangoli is the root of most profound sense of being thru
-craftsmanship in India. Symmetry of the Rangoli brings unified consideration. In India especially in southern part Rangoli is a must seen art in front
-of every house. It is believed that the moment you pass through Rangoli you are separated from the past and future and are compelled to stay in
-present. You will have full focus in the event that you are going for into a house. Furthermore this is precisely what the rangoli does to one's brain
-i.e. It has a relieving impact. Rangoli is an art of vibration example which was found by Indians a large number of years prior and been made a
-piece of the way of life for otherworldly, tasteful & exploratory purposes. Rangoli is truly not a mechanical or fancy marvel. Technology is growing
-at a pace. We have witnessed the invention of robots, machines, electricity etc. Industrial Robots can be used for different applications which simply
-cut across industrial and personal purposes. They perform different tasks based on how they have been programmed or taught manually. More and
-more HCI researchers are trying to make a mechanical device to draw what they visualize of. As the ideas and technologies develop, it’s clear that
-drawing robots can be serious indeed. The development of service robot became popular recently due to the fact that society needs robots to relax
-human from the tedious, exhaustive physical efforts and time consuming job. Recent generations of robots has even more resemble to humans like
-drawing and artistic capacities as a hand drawn painting does not have the required looks as desired. This motivated researchers to design interactive
-drawing robots that can mimic the complexity and style of human modeling of Rangoli by applying Computer Aided Rangoli mechanism. The project places emphasis on outdoor painting, a domestic application using small robots. 
+Rangoli is an art form, originating in the Indian subcontinent, in which patterns are created on the floor or the ground using materials such as coloured rice, coloured sand, quartz powder, flower petals, and coloured rocks. It is usually made during Diwali or Tihar, Onam, Pongal, Sankranthi and other Hindu festivals in the Indian subcontinent. It is made mostly during diwali. Designs are passed from one generation to the next, keeping both the art form and the tradition alive.[1]
+The purpose of rangoli is to feel strength, generosity, and it is thought to bring good luck. Design depictions may also vary as they reflect traditions, folklore, and practices that are unique to each area. It is traditionally done by girls or women, although men and boys do it as well. Generally, this practice is showcased during occasions such as festivals, auspicious observances, marriage celebrations and other similar milestones and gatherings.
+The tradition of Rangoli originated in Maharashtra state and slowly disseminated to other parts of India. Rangoli also known as Kolam in southern India, Chowkpurana in northern India, Mandana in Rajasthan, Aripana in Bihar, Alpana in Bengal. It is the ancient hindu religious floor art.
+
 # 2. RELATED WORKS
  Similar idea identified with this thought has been used to build up a framework which is remotely controlled by means of an Android device [2] by
 a group of research individuals from New York Institute of Technology. The framework is implied for hunt mission under the rubbles in the event
