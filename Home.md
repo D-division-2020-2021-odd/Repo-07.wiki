@@ -1,47 +1,24 @@
 # **INTRODUCTION OF RANGOLI BOT**
 Rangoli is an art form, originating in the Indian subcontinent, in which patterns are created on the floor or the ground using materials such as coloured rice, coloured sand, quartz powder, flower petals, and coloured rocks. It is usually made during Diwali or Tihar, Onam, Pongal, Sankranthi and other Hindu festivals in the Indian subcontinent. It is made mostly during diwali. Designs are passed from one generation to the next, keeping both the art form and the tradition alive.[1]
 The purpose of rangoli is to feel strength, generosity, and it is thought to bring good luck. Design depictions may also vary as they reflect traditions, folklore, and practices that are unique to each area. It is traditionally done by girls or women, although men and boys do it as well. Generally, this practice is showcased during occasions such as festivals, auspicious observances, marriage celebrations and other similar milestones and gatherings.
-The tradition of Rangoli originated in Maharashtra state and slowly disseminated to other parts of India. Rangoli also known as Kolam in southern India, Chowkpurana in northern India, Mandana in Rajasthan, Aripana in Bihar, Alpana in Bengal. It is the ancient hindu religious floor art.
+The tradition of Rangoli originated in Maharashtra state and slowly disseminated to other parts of India. Rangoli also known as Kolam in southern India, Chowkpurana in northern India, Mandana in Rajasthan, Aripana in Bihar, Alpana in Bengal. It is the ancient Hindu religious floor art.
 
-# 2. RELATED WORKS
- Similar idea identified with this thought has been used to build up a framework which is remotely controlled by means of an Android device [2] by
-a group of research individuals from New York Institute of Technology. The framework is implied for hunt mission under the rubbles in the event
-of common debacles. The gadget used by them is sufficiently little to move over and go through tight spaces. As because of the light weight of the
-gadget it can move over the rubbles without taking a chance with the lives of conceivable survivors. This framework uses sensors which devours a ton of vitality and in addition have higher expense.
-In an alternate work a Wall painting robot [3] is used for picture painting in the outer walls, cleaning, tile division senses and repair work
-without the inclusion of people to minimize the danger of life of individuals working in common structure development. However the fundamental
-bad mark of this framework is that it needs an immense set up for legitimate working.
-In another work a robotic system [4] was customized to paint letter sets using its Flex pendant. The Flex Pendant was utilized to
-physically instruct the robot how to take after the ways for particular focuses of letters. The robot End Effecter was picked and mounted on the robot
-to perform a powerful painting assignment. It was  modified in light of its usefulness.
-        A smart device to design and fabricate graphics on uneven surface is described in [5]. Apart from painting graphics on uneven surface this
-system omits the drawbacks of previously developed system related to this concept and also overcome throughout involvement of humans in due
-course of painting
-# 3 SETUP EXPLANATION:
-The best part of this system is its interactive behavior with the haptic device shown in figure 2 which is carried out using optical sensor for
-feedback. This feedback is processed and passed to Arduino [6] placed on the agent through wireless medium for controlling the movement of the
-agent. Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing
-software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used. Arduino
-is connected to a wireless device ZigBee [7] for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared
-wheels having 7inches by 6inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to
-distinguish it from any other object in the vicinity of the camera. Johnson geared wheels are controlled by Arduino through Dual H-Bridge [8]
-which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the
-agent and for spraying color shown in figure.5
-Rangoli to be drawn is first browsed and then it is passed through an edge detection filter for extracting the edges of desired Rangoli. Layer 3
-virtually project this edge detected image. The system begins examining starting with one corner then onto the next in a straight manner as it may
-be. Here supposition is that the canvas will be of square or rectangular shape henceforth examining for the focuses is raster scanning method. All the 
-3
-while it likewise locates agent’s position at first glance which is projected in layer 4. While scanning, system compares layer1 and Layer3 of the
-multilayered approach. In the wake of getting agent’s position system sends agent to first spot on Physical Layer or Layer 1. From there onwards the
-system will begin spraying the color. The sprayed position and sprayed shape is checked by the camera where it is always sending the live status of
-the depiction to the computer. Computer compares the sprayed image with the desired pattern which helps in keeping track of the working of the
-system. A flowchart is depicted below in which explains the processing of this system.
+# SETUP EXPLANATION:
+The best part of this system is its interactive behavior with the haptic device which is carried out by using optical sensors of feedback. this feedback is processed and passed to Arduino placed on the agent through wireless medium for controlling the movement of the agent. Arduino is the open source physical computing platform based on simple microcontroller board and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. Arduino is connected to wireless device ZigBee for receiving signal from the system through ZigBee shield. Johnson geared wheels are controlled by Arduino through dual H-bridge which accepts standard TTL logic levels and drive inductive loads such as motors. The system begins examining starting with one corner then onto the next in a straight manner as it may be. All the three wheel while it likewise locates the agent position at first glance with projected in layer 4. While scanning system compares layer 1 and layer 3 of multi layered approach. 
+
+|SL NO|Components or parts used|Mechanism or working principle identified|
+|---|---|---|
+|---|Electronics /Mechanical|---|
+|1|Arduino|They are able to read inputs light on sensors|
+|2|H-Bridge|This allows the voltage o be flowing in any direction|
+|3|Battery|It works on the oxidation and reduction reaction of the electrolyte with metals|
+|4|wheels|Wheels reduce friction|
 ![rangoli design](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
-# 4. SYSTEM DESIGN
-The system is designed to perform traditional painting using open source framework with contemporary tools to create human drawing
-environment like situation. The flowchart for accomplishing such task is explained below
-![flowchart](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
-# 5. USER INTERFACE:
+# How is Rangoli drawn?
+A pinch of rangoli powder is taken using the index finger and thumb as the rangoli is the coarse powder of special soft white stone, which can flow freely when slowly released from the fingers.
+## To make a Rangoli:
+1. The surface is prepared by cleaning it thorough. The surface was smeared with cow dung or  
+# USER INTERFACE:
 In order to have initial command from user to the system, an interface is designed. The figure 6 shows the interface designed for such system. In
 screen1 of the interface live video from the optical sensor of the canvas is shown through which the movement of the agent can be tracked. This
 screen is layer4 of multilayered approach. In screen2 the user uploads the image. Then using canny edge detection the edges of the image are
@@ -51,16 +28,9 @@ on the instructions in the Arduino the agent move accordingly and sprinkles colo
 the haptic device in case of any problem occurred during its runtime.
 ![rangoli design](https://vigyanashram.files.wordpress.com/2017/01/15970584_607500396108280_1883389441_n1.png?w=208&h=155)
 
-# 6. CONCLUSION AND FUTURE WORK
-Focus of the work was to design a system which is capable of doing automated painting using haptic devices. Result shows that such system will be
-effective even for painting graphics on uneven surface, which omits the drawbacks of prior systems. It is more effective as it also removes
-throughout involvement of humans for working of the system. The graphics designed by this system will be more accurate as compared to humans
-if the system is used with more calibers. As the communication between the agent and the system is through wireless medium hence it can be
-accessed remotely. In this system the input taken was a colored image if the image is binary then there is no need of edge detection.
-Instead of using computer it can be gotten to through PDA with the help of app, where in place of browsing an image they can draw it on
-their Smartphone. This work can be stretched out to multicolored Rangoli. Few instruments can be appended to expand the usefulness of the system
-like in the field of fossil science.
-# 7. REFERENCES:
+# CONCLUSION AND FUTURE WORK 
+Thus we can conclude that Rangoli is the most attractive design in our country. The graphics designed by this system are more accurate than humans.  The communication between the agent and the system is through wireless medium hence it can be accessed remotely. It will be easy for many to use the Rangoli bot machines as it will be automatedly machine. 
+#  REFERENCES:
 1. Rangoli website. [Online]. Available from URL: http://en.wikipedia.org/wiki/Rangoli, accessed on 12th Feb. 2015.
 2. Yuxin Jing, et al. “ AndroRC: An Android Remote Control Car Unit for Search Missions” , in Systems, Applications and Technology
 Conference (LISAT), 2014 , pp. 1 – 5
