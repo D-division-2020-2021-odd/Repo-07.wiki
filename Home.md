@@ -14,10 +14,6 @@ The best part of this system is its interactive behavior with the haptic device 
 |3|Battery|It works on the oxidation and reduction reaction of the electrolyte with metals|
 |4|wheels|Wheels reduce friction|
 ![rangoli design](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
-# How is Rangoli drawn?
-A pinch of rangoli powder is taken using the index finger and thumb as the rangoli is the coarse powder of special soft white stone, which can flow freely when slowly released from the fingers.
-## To make a Rangoli:
-1. The surface is prepared by cleaning it thorough. The surface was smeared with cow dung or  
 # USER INTERFACE:
 In order to have initial command from user to the system, an interface is designed. The figure 6 shows the interface designed for such system. In
 screen1 of the interface live video from the optical sensor of the canvas is shown through which the movement of the agent can be tracked. This
