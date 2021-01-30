@@ -1,4 +1,4 @@
-# 2.Conceptual Design and Product Architecture
+ # 2.Conceptual Design and Product Architecture
 ## 2.1 Establish Functions
 * The machine should draw the rangoli.
 * The machine should be portable.
