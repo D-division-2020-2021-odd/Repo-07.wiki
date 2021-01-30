@@ -8,7 +8,7 @@
 * The machine should have a sensor to indicate the completion of rangoli powder.
 * The machine should be easily movable.
 * Choose the colour selected by user
-## 2.2Function Tree
+ ## 2.2Function Tree and Functional Clustering
        Draw rangoli
 `Holding/releasing the rangoli`
 `Filling the rangoli Containers `
@@ -17,13 +17,14 @@
 `Patterns of rangoli`
 `Rangoli should be regulated`                                 
 
-2. Indication
+       Indication
 `Switch on/off`
 `Process completion`
 `Sensor`
 
-3. Storage
+       Storage
 
-## 2.3 Functional Clustering
-
-
+## 2.4 Subsystem identified
+* Draw a rangoli
+* Indication
+* Storage
