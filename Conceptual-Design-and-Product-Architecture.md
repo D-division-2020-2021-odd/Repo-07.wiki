@@ -9,21 +9,21 @@
 * The machine should be easily movable.
 * Choose the colour selected by user
 ## 2.2Function Tree
- Rangoli Bot Machine 
+       Draw rangoli
+`Holding/releasing the rangoli`
+`Filling the rangoli Containers `
+`Selecting the Moulds`
+`Rangoli should be free handed`
+`Patterns of rangoli`
+`Rangoli should be regulated`                                 
 
-***
-1.Draw a rangoli                                                                                                                                                                                    
-*  Holding/releasing the rangoli                          
-*  The rangoli should be free handed                      
-* Patterns of rangoli should be drawen                    
-* Regulating the rangoli                                  
-
-***
 2. Indication
-* Switch on/off
-* Process completion
-* Sensor
+`Switch on/off`
+`Process completion`
+`Sensor`
 
-***
 3. Storage
+
+## 2.3 Functional Clustering
+
 
