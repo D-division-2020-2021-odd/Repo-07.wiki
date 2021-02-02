@@ -9,7 +9,7 @@
  ## 2.2Function Tree
     
  ![](https://github.com/D-division-2020-2021-odd/Repo-07/blob/main/rangoli%20chat%201.png?raw=true) 
-       Functional Clustering                          
+      #  Functional Clustering                          
 ## 2.4 Subsystem identified
 * Draw a rangoli
 * Indication
