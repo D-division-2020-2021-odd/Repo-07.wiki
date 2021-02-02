@@ -35,7 +35,8 @@
 |01|The machine should be automatic|
 |02|The machine should be eco-friendly|
 |03|The machine should be portable|
-
+|04|it is easly moveable in type of surface|
+|05|It should work accurately|
 ### Problem defination version 1.1=Design a automatic rangoli which can draw accurate, it should be eco-friendly and portable.
 
 
@@ -45,6 +46,8 @@
 |01|The machine should be less than 3kg|
 |02|Machine should work atleast 2 hours|
 |03|The machine budget should be 5000-6000|
+|04|Dimention of the mechine is 3 cubic m|
+|05|the mechine should draw 4 drawing in durable time|
 ### Problem defination version 1.2=The rangoli bot should be easily transportable to one place to another place. It should work for minimum 2 hours and the machine budget should be 5000-6000.
 
 
