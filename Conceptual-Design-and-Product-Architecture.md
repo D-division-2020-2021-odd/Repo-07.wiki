@@ -9,7 +9,7 @@
 * The machine should be easily movable.
 * Choose the colour selected by user
  ## 2.2Function Tree and Functional Clustering
-     
+    
  Draw rangoli
 `Holding/releasing the rangoli`
 `Filling the rangoli Containers `
