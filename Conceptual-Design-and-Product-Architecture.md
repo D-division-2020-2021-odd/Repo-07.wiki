@@ -9,7 +9,7 @@
 * The machine should be easily movable.
 * Choose the colour selected by user
  ## 2.2Function Tree and Functional Clustering
-      Rangoli bot chat 01.pptx
+     
  Draw rangoli
 `Holding/releasing the rangoli`
 `Filling the rangoli Containers `
