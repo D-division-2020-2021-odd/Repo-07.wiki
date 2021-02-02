@@ -6,7 +6,7 @@
 ## 1.1 Question and Answer
 |Questions such as|Answer|Objective/Function/Constraint|
 |---|---|---|
-|Budget|Maximum 5000|Constraint|
+|budget|Maximum 4000|Constraint|
 |Size|3 feet|Constraint|
 |Automatic or Manual|Automatic|Objective|
 |Weight|1kg|Constraint|
