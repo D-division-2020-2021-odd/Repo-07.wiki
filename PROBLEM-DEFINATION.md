@@ -47,7 +47,7 @@
 |02|Machine should work atleast 2 hours|
 |03|The machine budget should be 5000-6000|
 |04|Dimention of the mechine is 3 cubic m|
-|05|the mechine should draw 4 drawing in durable time|
+|05|The mechine should draw 4 drawing in durable time|
 ### Problem defination version 1.2=The rangoli bot should be easily transportable to one place to another place. It should work for minimum 2 hours and the machine budget should be 5000-6000.
 
 
@@ -56,6 +56,6 @@
 |---|---|
 |01|Drawing a rangoli|
 |02|It should indicate after completion of drawing rangoli|
-|03|It should be movable easily|
+|03||
 ### Problem defination version 1.3= Drawing a rangoli properly and it shoud indicate after the completion of drawing rangoli and it should be easily movable.
 
