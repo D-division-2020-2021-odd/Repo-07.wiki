@@ -15,10 +15,10 @@
 |Machine should be moveable or constant?|Movable|Function|
 |How much time should the machine work?|2 hours|constraint|
 |Machine should be portable or not?|Portable|Function|
-|Stock sensor|yes|Function|
+|Stock sensor should be used or not?|yes|Function|
 |Arduino|yes|Objective|
 |H-bridge|yes|Objective|
-|Design|Normal|Function|
+|Which type of rangoli it should draw?|Free handed|Function|
 
 ## 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements
 |Observations and from Lit.Survey|Requirements|
