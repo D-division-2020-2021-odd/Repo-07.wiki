@@ -4,16 +4,16 @@
 ## # Need Statement:Rangoli Bot
 
 ## 1.1 Question and Answer
-|Questions such as|Answer|Objective/Function/Constraint|
+|Questions |Answer|Objective/Function/Constraint|
 |---|---|---|
-|budget|Maximum 4000|Constraint|
-|Size|3 feet|Constraint|
-|Automatic or Manual|Automatic|Objective|
-|Weight|1kg|Constraint|
-|How many rangoli colours are used?|Atleast 4-5|Objective|
-|Battery Backup|4 hours|Constraint|
-|Machine should moveable or constant|Movable|Function|
-|How much time it should work?|2 hours|constraint|
+|What should be the budget?|Maximum 4000|Constraint|
+|What should be size?|3 feet|Constraint|
+|Should the machine be Automatic or Manual?|Automatic|Objective|
+|What should be the Weight of machine?|1kg|Constraint|
+|How many rangoli colours should be used?|Atleast 4-5|Objective|
+|What should be the Battery Backup?|4 hours|Constraint|
+|Machine should be moveable or constant?|Movable|Function|
+|How much time should the machine work?|2 hours|constraint|
 |Machine should be portable or not?|Portable|Function|
 |Stock sensor|yes|Function|
 |Arduino|yes|Objective|
