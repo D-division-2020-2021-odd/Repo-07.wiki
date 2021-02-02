@@ -1,6 +1,6 @@
 # Problem Defination
 1. Designers: Prasanna, Suresh
-2.Clients:Kavita, Yesheswini
+1. Clients:Kavita, Yesheswini
 ## # Need Statement:Rangoli Bot
 
 ## 1.1 Question and Answer
