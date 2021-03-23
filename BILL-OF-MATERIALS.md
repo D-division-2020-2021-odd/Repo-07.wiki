@@ -2,5 +2,8 @@
 |-------|------------------|---------------|----------|
 |01|FOAM SHEET | 10MM| 01|
 |02|ACRYLIC SHEET| 5MM|01|
-|03|MOTOR CLAMP| |01|
-|04|NUTS(M4)|25MM|06| 
+|03|MOTOR CLAMP| |02|
+|04|NUTS(M4)|25MM ,50mm|06,04| 
+|05|nuts(m3)|20mm|02|
+|06|Nylon rod|30mm|01|
+|07|C Channel|1/2*1/2|02|
