@@ -1,6 +1,6 @@
 | SL.NO| NAME OF CONSUMBLE | SPECIFICATION | QUANTITY |
 |-------|------------------|---------------|----------|
-|01|FOAM SHEET | 10MM| 01|
+|01|FOAM SHEET | 10MM(60*60)| 01|
 |02|ACRYLIC SHEET| 5MM|01|
 |03|MOTOR CLAMP| |02|
 |04|NUTS(M4)|25MM ,50mm|06,04| 
