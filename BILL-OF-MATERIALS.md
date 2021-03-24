@@ -7,3 +7,8 @@
 |05|nuts(m3)|20mm|02|
 |06|Nylon rod|30mm|01|
 |07|C Channel|1/2*1/2|02|
+
+
+
+# FLOW CHART
+![](https://github.com/D-division-2020-2021-odd/Repo-07/blob/main/FLOW%20CHART.PNG?raw=true)
