@@ -32,4 +32,5 @@ x=18kgcm
 
 
 # BATTERY SIZE
-at 12volt
+
+## at 12volt
